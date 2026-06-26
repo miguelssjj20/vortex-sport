@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja | Vortex Sport</title>
+  <meta name="description" content="Compre camisetas esportivas, calças fitness, calçados e suplementos na loja online Vortex Sport.">
+  <meta name="keywords" content="loja Vortex Sport, comprar roupas esportivas, suplementos esportivos, calçados esportivos">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Loja | Vortex Sport">
+  <meta property="og:description" content="Catálogo de produtos esportivos da Vortex Sport.">
+  <meta property="og:image" content="https://statuesque-mandazi-f14e5a.netlify.app/assets/vortex-logo.png">
+  <meta property="og:url" content="https://statuesque-mandazi-f14e5a.netlify.app/loja.html">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://statuesque-mandazi-f14e5a.netlify.app/loja.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vortex Sport início">
+      <img class="brand-logo" src="assets/vortex-logo.png" alt="Vortex Sport">
+      <span>Vortex Sport</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a class="active" href="loja.html">Loja</a>
+      <a href="carrinho.html">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Catálogo Firebase</p>
+      <h1>Loja Vortex</h1>
+      <p>Produtos carregados diretamente do Firestore e adicionados ao carrinho em tempo real.</p>
+    </section>
+
+    <section class="section">
+      <div class="toolbar">
+        <label for="categoryFilter">Filtrar categoria</label>
+        <select id="categoryFilter" data-category-filter>
+          <option value="todos">Todos</option>
+          <option value="camisetas">Camisetas</option>
+          <option value="calcas">Calças</option>
+          <option value="calcados">Calçados</option>
+          <option value="suplementos">Suplementos</option>
+        </select>
+      </div>
+
+      <div class="products-grid" data-products-list>
+        <div class="loading">Carregando loja...</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>© 2026 Vortex Sport. Loja esportiva com Firebase.</p>
+  </footer>
+
+  <script src="js/products.js?v=7"></script>
+  <script src="js/script.js?v=7"></script>
+</body>
+</html>

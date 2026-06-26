@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Calca Jogger Vortex</title>
+  <desc id="desc">Black jogger pants with orange details.</desc>
+  <rect width="900" height="675" fill="#171717"/>
+  <path d="M330 78 L570 78 L548 602 L486 602 L450 298 L414 602 L352 602 Z" fill="#0f0f0f" stroke="#ffffff" stroke-width="12"/>
+  <path d="M330 78 L570 78 L558 150 L342 150 Z" fill="#ffffff"/>
+  <path d="M362 210 L430 210" stroke="#ff6a00" stroke-width="20" stroke-linecap="round"/>
+  <path d="M470 210 L538 210" stroke="#ff6a00" stroke-width="20" stroke-linecap="round"/>
+  <path d="M352 602 L414 602 L414 635 L344 635 Z" fill="#ff6a00"/>
+  <path d="M486 602 L548 602 L556 635 L486 635 Z" fill="#ff6a00"/>
+</svg>

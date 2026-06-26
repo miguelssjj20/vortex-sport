@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho | Vortex Sport</title>
+  <meta name="description" content="Carrinho de compras da Vortex Sport com pagamento PIX, CPF e telefone.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://statuesque-mandazi-f14e5a.netlify.app/carrinho.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vortex Sport início">
+      <img class="brand-logo" src="assets/vortex-logo.png" alt="Vortex Sport">
+      <span>Vortex Sport</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="loja.html">Loja</a>
+      <a class="active" href="carrinho.html">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Compra em andamento</p>
+      <h1>Seu carrinho</h1>
+      <p>Itens sincronizados com Firestore usando um identificador local do navegador.</p>
+    </section>
+
+    <section class="section cart-layout">
+      <div class="cart-list" data-cart-list>
+        <div class="loading">Carregando carrinho...</div>
+      </div>
+
+      <aside class="cart-summary">
+        <h2>Resumo</h2>
+        <div class="summary-line">
+          <span>Itens</span>
+          <strong data-cart-items-total>0</strong>
+        </div>
+        <div class="summary-line total">
+          <span>Total</span>
+          <strong data-cart-total>R$ 0,00</strong>
+        </div>
+        <button class="btn btn-primary full" type="button" data-checkout>Finalizar compra</button>
+        <a class="btn btn-secondary full" href="loja.html">Continuar comprando</a>
+
+        <form class="pix-payment" data-pix-form hidden>
+          <div class="payment-heading">
+            <p class="eyebrow">Pagamento</p>
+            <h3>PIX</h3>
+          </div>
+
+          <label>
+            CPF
+            <input type="text" name="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required>
+          </label>
+
+          <label>
+            Telefone
+            <input type="tel" name="telefone" inputmode="tel" maxlength="15" placeholder="(00) 00000-0000" required>
+          </label>
+
+          <div class="pix-box">
+            <span>Chave PIX</span>
+            <strong data-pix-key>vortexsport@pix.com</strong>
+          </div>
+
+          <button class="btn btn-primary full" type="submit">Pagar com PIX</button>
+          <button class="btn btn-secondary full" type="button" data-cancel-payment>Cancelar</button>
+        </form>
+
+        <div class="payment-success" data-payment-success hidden>
+          <p class="eyebrow">Pedido confirmado</p>
+          <strong data-order-code>VS-000000</strong>
+          <span>Pagamento PIX registrado com sucesso.</span>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>© 2026 Vortex Sport. Carrinho conectado ao Firebase.</p>
+  </footer>
+
+  <script src="js/products.js?v=8"></script>
+  <script src="js/script.js?v=8"></script>
+</body>
+</html>

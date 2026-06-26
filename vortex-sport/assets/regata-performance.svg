@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Regata Performance</title>
+  <desc id="desc">Orange and black training tank top.</desc>
+  <rect width="900" height="675" fill="#151515"/>
+  <path d="M320 72 L390 108 C405 170 495 170 510 108 L580 72 C550 162 575 235 625 315 L590 598 L310 598 L275 315 C325 235 350 162 320 72 Z" fill="#ff6a00"/>
+  <path d="M370 132 C390 224 510 224 530 132 L544 598 L456 598 C482 470 478 360 450 275 C422 360 418 470 444 598 L356 598 Z" fill="#0f0f0f"/>
+  <path d="M353 390 L505 390 L472 482 L320 482 Z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Vortex Sport</title>
+  <meta name="description" content="Entre em contato com a Vortex Sport para dúvidas sobre produtos esportivos, pedidos e parcerias.">
+  <meta name="keywords" content="contato Vortex Sport, atendimento loja esportiva, suporte Vortex Sport">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Contato | Vortex Sport">
+  <meta property="og:description" content="Fale com a Vortex Sport sobre produtos, pedidos e atendimento.">
+  <meta property="og:image" content="https://statuesque-mandazi-f14e5a.netlify.app/assets/vortex-logo.png">
+  <meta property="og:url" content="https://statuesque-mandazi-f14e5a.netlify.app/contato.html">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://statuesque-mandazi-f14e5a.netlify.app/contato.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vortex Sport início">
+      <img class="brand-logo" src="assets/vortex-logo.png" alt="Vortex Sport">
+      <span>Vortex Sport</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="loja.html">Loja</a>
+      <a href="carrinho.html">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+      <a class="active" href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Atendimento</p>
+      <h1>Fale com a Vortex</h1>
+      <p>Envie sua mensagem. O formulário grava tudo na coleção contatos do Firestore.</p>
+    </section>
+
+    <section class="section contact-layout">
+      <form class="contact-form" data-contact-form>
+        <label>
+          Nome
+          <input type="text" name="nome" placeholder="Seu nome" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </label>
+        <label>
+          Mensagem
+          <textarea name="mensagem" rows="6" placeholder="Como podemos ajudar?" required></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar mensagem</button>
+      </form>
+
+      <div class="contact-panel">
+        <p class="eyebrow">Vortex Sport</p>
+        <h2>Performance também no atendimento</h2>
+        <p>Use este canal para dúvidas sobre produtos, pedidos e parcerias esportivas.</p>
+        <div class="contact-info">
+          <span>thiagooliveiralinhares404@gmail.com</span>
+          <span>11 95580 1423</span>
+          <span>Segunda a sexta, 9h às 18h</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>© 2026 Vortex Sport.</p>
+  </footer>
+
+  <script src="js/products.js?v=7"></script>
+  <script src="js/script.js?v=7"></script>
+</body>
+</html>

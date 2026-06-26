@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Calca Training Flex</title>
+  <desc id="desc">Flexible black training pants.</desc>
+  <rect width="900" height="675" fill="#101010"/>
+  <path d="M342 72 L558 72 L590 612 L486 612 L450 266 L414 612 L310 612 Z" fill="#f5f5f5"/>
+  <path d="M342 72 L558 72 L552 160 L348 160 Z" fill="#ff6a00"/>
+  <path d="M432 160 L468 160 L486 612 L450 266 L414 612 L396 612 Z" fill="#1b1b1b"/>
+  <path d="M310 612 L414 612 L414 640 L294 640 Z" fill="#ff6a00"/>
+  <path d="M486 612 L590 612 L606 640 L486 640 Z" fill="#ff6a00"/>
+</svg>

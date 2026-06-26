@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Camiseta Dry Vortex</title>
+  <desc id="desc">Black and orange athletic shirt.</desc>
+  <rect width="900" height="675" fill="#121212"/>
+  <path d="M170 126 L318 72 L382 142 L450 158 L518 142 L582 72 L730 126 L665 300 L590 275 L590 578 L310 578 L310 275 L235 300 Z" fill="#f6f6f6"/>
+  <path d="M318 72 L382 142 C405 176 495 176 518 142 L582 72 L536 230 L450 258 L364 230 Z" fill="#ff6a00"/>
+  <path d="M330 300 L570 300 L570 578 L330 578 Z" fill="#0f0f0f"/>
+  <path d="M388 382 L512 382 L476 478 L352 478 Z" fill="#ff6a00"/>
+  <text x="378" y="440" fill="#0f0f0f" font-family="Arial, sans-serif" font-size="46" font-weight="900">VS</text>
+</svg>

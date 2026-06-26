@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Vortex Sport training hero</title>
+  <desc id="desc">Athletic training scene in black, orange and white.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#101010"/>
+      <stop offset="0.52" stop-color="#1b1b1b"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#ff9a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <path d="M0 680 C260 590 415 675 610 600 C820 520 970 360 1600 425 L1600 900 L0 900 Z" fill="#141414"/>
+  <path d="M930 125 L1320 125 L1125 760 L735 760 Z" fill="#ff6a00" opacity=".18"/>
+  <circle cx="1080" cy="220" r="72" fill="#f5f5f5"/>
+  <path d="M1000 305 C1070 275 1165 285 1234 345 L1172 470 C1128 430 1075 420 1020 448 Z" fill="url(#orange)"/>
+  <path d="M1018 452 L1168 468 L1276 722 L1170 738 L1102 586 L1045 760 L932 760 Z" fill="#f7f7f7"/>
+  <path d="M989 332 L822 438" stroke="#f7f7f7" stroke-width="44" stroke-linecap="round"/>
+  <path d="M1220 360 L1412 332" stroke="#f7f7f7" stroke-width="44" stroke-linecap="round"/>
+  <path d="M190 710 L520 710" stroke="#ff6a00" stroke-width="34" stroke-linecap="round"/>
+  <path d="M260 635 L570 635" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity=".72"/>
+  <text x="86" y="830" fill="#ffffff" font-family="Arial, sans-serif" font-size="58" font-weight="900">VORTEX SPORT</text>
+</svg>

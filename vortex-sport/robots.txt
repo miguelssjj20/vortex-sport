@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://statuesque-mandazi-f14e5a.netlify.app/sitemap.xml

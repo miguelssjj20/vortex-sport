@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Whey Protein 900g</title>
+  <desc id="desc">Whey protein supplement jar.</desc>
+  <rect width="900" height="675" fill="#111111"/>
+  <ellipse cx="450" cy="150" rx="162" ry="48" fill="#ffffff"/>
+  <path d="M288 150 L340 590 C380 632 520 632 560 590 L612 150 C575 188 325 188 288 150 Z" fill="#f4f4f4"/>
+  <path d="M318 278 L582 278 L560 506 L340 506 Z" fill="#ff6a00"/>
+  <text x="348" y="390" fill="#0f0f0f" font-family="Arial, sans-serif" font-size="68" font-weight="900">WHEY</text>
+  <text x="392" y="452" fill="#0f0f0f" font-family="Arial, sans-serif" font-size="42" font-weight="900">900G</text>
+</svg>

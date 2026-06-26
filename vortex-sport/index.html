@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex Sport | Performance em Movimento</title>
+  <meta name="description" content="Vortex Sport é uma loja online de produtos esportivos com camisetas, calças, calçados e suplementos para treino.">
+  <meta name="keywords" content="Vortex Sport, loja esportiva, roupas esportivas, suplementos, calças fitness, tênis esportivo">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Vortex Sport | Loja Esportiva Online">
+  <meta property="og:description" content="Produtos esportivos para treino, academia e performance. Conheça a Vortex Sport.">
+  <meta property="og:image" content="https://statuesque-mandazi-f14e5a.netlify.app/assets/vortex-logo.png">
+  <meta property="og:url" content="https://statuesque-mandazi-f14e5a.netlify.app/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://statuesque-mandazi-f14e5a.netlify.app/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vortex Sport início">
+      <img class="brand-logo" src="assets/vortex-logo.png" alt="Vortex Sport">
+      <span>Vortex Sport</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="active" href="index.html">Início</a>
+      <a href="loja.html">Loja</a>
+      <a href="carrinho.html">Carrinho <span class="cart-count" data-cart-count>0</span></a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Loja esportiva online</p>
+        <h1>Vortex Sport</h1>
+        <p class="hero-copy">Roupas, calças e suplementos para treinos com intensidade, visual forte e compra conectada ao Firebase.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="loja.html">Comprar agora</a>
+          <a class="btn btn-secondary" href="#destaques">Ver destaques</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band" id="destaques">
+      <div class="section-heading">
+        <p class="eyebrow">Alta performance</p>
+        <h2>Equipamento certo para cada treino</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Camisetas esportivas</h3>
+          <p>Tecidos leves, cortes atléticos e peças prontas para academia, corrida e rotina.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Calças fitness</h3>
+          <p>Modelos flexíveis para treino funcional, musculação e aquecimento.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Suplementos</h3>
+          <p>Itens selecionados para energia, recuperação e evolução nos treinos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section product-preview">
+      <div class="section-heading">
+        <p class="eyebrow">Firestore em tempo real</p>
+        <h2>Produtos cadastrados no banco</h2>
+      </div>
+
+      <div class="products-grid compact" data-featured-products>
+        <div class="loading">Carregando produtos...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Vortex Sport. Projeto escolar e portfólio com Firebase.</p>
+  </footer>
+
+  <script src="js/products.js?v=7"></script>
+  <script src="js/script.js?v=7"></script>
+</body>
+</html>
